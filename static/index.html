@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Real Estate Evaluator</title>
+  <link rel="icon" href="/house.png" type="image/png">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <img src="/house.png" alt="" class="mark" width="46" height="46">
+      <div>
+        <p class="eyebrow">Documents / RealEstate</p>
+        <h1>Real Estate Evaluator</h1>
+      </div>
+    </div>
+    <nav id="modes" aria-label="Analysis"></nav>
+    <div class="header-actions no-print">
+      <button type="button" id="save" class="ghost">Save</button>
+      <span id="save-status" class="status"></span>
+      <label class="project-label">Projects
+        <select id="projects"><option value="">Load a saved deal</option></select>
+      </label>
+      <button type="button" id="compare" class="ghost">Compare</button>
+      <button type="button" id="reset" class="ghost">Reset example</button>
+    </div>
+  </header>
+  <main>
+    <section id="form-panel" class="no-print"></section>
+    <section id="report" aria-live="polite"></section>
+    <section id="compare-panel" class="compare-panel" hidden></section>
+  </main>
+  <footer class="no-print">
+    Calculations follow the rental and flip workbooks in Financial_Spreadsheets.
+    This is a decision aid, not a loan approval or tax advice.
+  </footer>
+  <script src="/app.js"></script>
+</body>
+</html>

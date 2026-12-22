@@ -1,0 +1,31 @@
+{
+  "name": "Raleigh buy or lease",
+  "mode": "occupy",
+  "saved": "2026-10-30T15:12:02+00:00",
+  "inputs": {
+    "mode": "occupy",
+    "name": "Raleigh buy or lease",
+    "address": "Raleigh metro typical home, not a single listing",
+    "city": "Raleigh",
+    "purchase_price": 428267,
+    "down_payment_pct": 0.035,
+    "interest_rate": 0.0724,
+    "loan_term_years": 30,
+    "closing_costs": 12848,
+    "pmi_pct": 0.0055,
+    "pmi_cancel_ltv": 0,
+    "tax_annual": 3913,
+    "insurance_annual": 1800,
+    "hoa_annual": 0,
+    "maintenance_pct": 0.01,
+    "appreciation": 0,
+    "selling_cost_pct": 0.06,
+    "horizon_years": 10,
+    "tax_bracket": 0,
+    "deduct": false,
+    "rent_monthly": 2114,
+    "rent_growth": 0,
+    "renter_insurance_annual": 250,
+    "alt_return": 0.05
+  }
+}
